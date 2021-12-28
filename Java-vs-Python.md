@@ -26,5 +26,5 @@ Both Java and Python are implementing a directed weighted graph and the same gra
 As seen clearly, the python program is significantly more efficient.
 On the other hand, the python's limitation reflecs when dealing with graphs with over 900 vertices. When python detects a recursive function that executes more than a particular number of iterations (usually 997), a RecursionError will appear on next iteration.
 This is because Python limits the depth of a recursion algorithm. This refers to how many times the function can call itself.
-Our program uses a recursive function on the centerPoint and isConnected algorithms.
+Our program uses a recursive function on the centerPoint and isConnected algorithms, and in cases with 10,000 vertices graph the program cannot calculate this functions.
    
